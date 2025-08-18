@@ -1,4 +1,4 @@
-package Exercício_1;
+
 
 import java.awt.Color;
 import java.awt.event.ActionEvent;
@@ -10,9 +10,9 @@ import javax.swing.JPanel;
 import javax.swing.SwingUtilities;
 import javax.swing.border.Border;
 
-public class ExercicioJPanel extends JFrame {
+public class Exercicio1 extends JFrame {
     
-    public ExercicioJPanel() {
+    public Exercicio1() {
         super("Painel de Controle!");
 
         setDefaultCloseOperation(EXIT_ON_CLOSE);
@@ -44,6 +44,6 @@ public class ExercicioJPanel extends JFrame {
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(() -> new ExercicioJPanel());
+        SwingUtilities.invokeLater(() -> new Exercicio1());
     }
 }
